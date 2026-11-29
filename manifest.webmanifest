@@ -1,0 +1,15 @@
+{
+  "name": "GEnC YAŞLAN – Banka, Sağlık ve e-Devlet Rehberi",
+  "short_name": "GEnC YAŞLAN",
+  "description": "Kuşaklararası Dijital Mentorluk – yaşlılar için banka, sağlık ve e-Devlet işlerinde adım adım güvenli rehber.",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#1d3f94",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

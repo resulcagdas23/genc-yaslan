@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1d3f94">
+<meta name="description" content="GEnC YAŞLAN – Intergenerational Digital Mentorship. Banka, sağlık ve e-Devlet rehberi / Banking, health and e-Government guide / Banku, veselības un e-pārvaldes ceļvedis.">
+<title>GEnC YAŞLAN</title>
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">İçeriğe geç</a>
+
+<header>
+  <div class="bar">
+    <button class="logo" data-go="home" data-i18n-aria="homeAria"><img src="img/icon-192.png" alt=""><span class="brand"><span class="brand-name">GEnC YAŞLAN</span><span class="brand-sub" data-i18n="brandSub"></span></span></button>
+    <div class="tools">
+      <button id="langBtn" class="lang-btn" data-act="lang" data-i18n-aria="langAria">🌐 <span id="langCode">TR</span></button>
+      <button id="fsDown" data-i18n-aria="fsDown">A−</button>
+      <button id="fsUp" data-i18n-aria="fsUp">A+</button>
+      <button id="hcBtn" data-i18n-aria="hc">◐</button>
+    </div>
+  </div>
+</header>
+
+<nav class="bottom" data-i18n-aria="menuAria">
+  <button data-go="home"><span class="ic">🏠</span><span data-i18n="navHome"></span></button>
+  <button data-go="saglik"><span class="ic">🏥</span><span data-i18n="navSaglik"></span></button>
+  <button data-go="devlet"><span class="ic">🏛️</span><span data-i18n="navDevlet"></span></button>
+  <button data-go="banka"><span class="ic">💳</span><span data-i18n="navBanka"></span></button>
+  <button data-go="guvenlik"><span class="ic">🛡️</span><span data-i18n="navGuv"></span></button>
+  <button data-go="yardim" class="sos"><span class="ic">📞</span><span data-i18n="navYardim"></span></button>
+</nav>
+
+<main id="main">
+
+  <!-- ANA SAYFA -->
+  <section class="page" id="home">
+    <div class="hero">
+      <img src="img/genc-yaslan-logo.jpg" data-i18n-alt="logoAlt" alt="" width="1271" height="1285">
+      <div>
+        <h1 id="greet"></h1>
+        <p class="lead" data-i18n="heroLead"></p>
+      </div>
+    </div>
+    <div class="country-note hidden" id="countryNote" data-i18n="countryNote"></div>
+
+    <input class="search" id="homeSearch" type="search" data-i18n-ph="homeSearchPh" data-i18n-aria="homeSearchAria">
+    <div id="homeResults" class="hidden">
+      <div class="grid" id="homeResultList"></div>
+      <p class="empty hidden" id="homeEmpty" data-i18n="homeEmpty"></p>
+    </div>
+
+    <div id="homeMain">
+      <div class="grid">
+        <button class="big" data-go="saglik"><span class="ic">🏥</span><span><b data-i18n="cardSaglikT"></b><small data-i18n="cardSaglikD"></small></span></button>
+        <button class="big" data-go="devlet"><span class="ic">🏛️</span><span><b data-i18n="cardDevletT"></b><small data-i18n="cardDevletD"></small></span></button>
+        <button class="big" data-go="banka"><span class="ic">💳</span><span><b data-i18n="cardBankaT"></b><small data-i18n="cardBankaD"></small></span></button>
+        <button class="big" data-go="guvenlik"><span class="ic">🛡️</span><span><b data-i18n="cardGuvT"></b><small data-i18n="cardGuvD"></small></span></button>
+        <button class="big" data-act="callRel"><span class="ic">👨‍👩‍👧</span><span><b data-i18n="cardRelT"></b><small data-i18n="cardRelD"></small></span></button>
+      </div>
+
+      <div id="favWrap" class="hidden">
+        <h2 data-i18n="favTitle"></h2>
+        <div class="grid" id="favList"></div>
+      </div>
+
+      <div class="alert" role="note" data-i18n="homeAlert"></div>
+
+      <button class="btn green wide hidden" id="installBtn" data-i18n="install"></button>
+    </div>
+  </section>
+
+  <!-- HASTA İŞLEMLERİM -->
+  <section class="page" id="saglik">
+    <button class="back" data-go="home" data-i18n="back"></button>
+    <h1 data-i18n="saglikTitle"></h1>
+    <p class="lead" data-i18n="saglikLead"></p>
+    <div class="btns" style="margin-bottom:16px">
+      <a class="btn green" href="tel:182" data-i18n="call182"></a>
+    </div>
+    <input class="search" type="search" data-filter="saglikList" data-i18n-ph="saglikSearchPh" data-i18n-aria="saglikSearchPh">
+    <div class="grid" id="saglikList"></div>
+    <div class="alert" data-i18n="saglikAlert"></div>
+  </section>
+
+  <!-- E-DEVLET -->
+  <section class="page" id="devlet">
+    <button class="back" data-go="home" data-i18n="back"></button>
+    <h1 data-i18n="devletTitle"></h1>
+    <p class="lead" data-i18n="devletLead"></p>
+    <input class="search" type="search" data-filter="devletList" data-i18n-ph="devletSearchPh" data-i18n-aria="devletSearchPh">
+    <div class="grid" id="devletList"></div>
+  </section>
+
+  <!-- BANKA -->
+  <section class="page" id="banka">
+    <button class="back" data-go="home" data-i18n="back"></button>
+    <h1 data-i18n="bankaTitle"></h1>
+    <p class="lead" data-i18n="bankaLead"></p>
+    <h2 data-i18n="bankaWhat"></h2>
+    <div class="grid" id="bankaIsler"></div>
+    <h2 data-i18n="bankaOfficial"></h2>
+    <p class="lead" style="font-size:1rem" data-i18n="bankaOfficialLead"></p>
+    <div class="grid" id="bankaList"></div>
+  </section>
+
+  <!-- GÜVENLİK -->
+  <section class="page" id="guvenlik">
+    <button class="back" data-go="home" data-i18n="back"></button>
+    <h1 data-i18n="guvTitle"></h1>
+    <p class="lead" data-i18n="guvLead"></p>
+    <div class="btns" style="margin-bottom:16px">
+      <button class="btn" data-act="quiz" data-i18n="quizBtn"></button>
+      <button class="btn ghost" data-act="speakRules" data-i18n="speakRules"></button>
+    </div>
+    <ul class="rules" id="rules"></ul>
+    <div class="alert" data-i18n="guvAlert"></div>
+  </section>
+
+  <!-- YARDIM -->
+  <section class="page" id="yardim">
+    <button class="back" data-go="home" data-i18n="back"></button>
+    <h1 data-i18n="yardimTitle"></h1>
+    <div class="svc">
+      <div class="svc-head"><span class="ic">👨‍👩‍👧</span><div class="tx"><b data-i18n="relTitle"></b><small id="relInfo"></small></div></div>
+      <div class="btns">
+        <button class="btn green" data-act="callRel" data-i18n="callRel"></button>
+        <button class="btn ghost" data-act="editRel" data-i18n="editRel"></button>
+      </div>
+    </div>
+    <h2 data-i18n="phonesTitle"></h2>
+    <p class="lead" style="font-size:1rem" data-i18n="phonesLead"></p>
+    <div class="grid" id="phones"></div>
+    <h2 data-i18n="otherTitle"></h2>
+    <div class="grid">
+      <button class="big small" data-act="lang"><span class="ic">🌐</span><span><b>Türkçe · English · Latviešu</b><small data-i18n="langTitle"></small></span></button>
+      <button class="big small" data-go="sss"><span class="ic">❓</span><span><b data-i18n="faqT"></b><small data-i18n="faqD"></small></span></button>
+      <button class="big small" data-go="hakkinda"><span class="ic">ℹ️</span><span><b data-i18n="aboutT"></b><small data-i18n="aboutD"></small></span></button>
+    </div>
+  </section>
+
+  <!-- SSS -->
+  <section class="page" id="sss">
+    <button class="back" data-go="yardim" data-i18n="back"></button>
+    <h1 data-i18n="sssTitle"></h1>
+    <p class="lead" data-i18n="sssLead"></p>
+    <div id="sssList"></div>
+  </section>
+
+  <!-- HAKKINDA -->
+  <section class="page" id="hakkinda">
+    <button class="back" data-go="yardim" data-i18n="back"></button>
+    <h1 data-i18n="aboutTitle"></h1>
+    <div class="project">
+      <img src="img/genc-yaslan-logo.jpg" data-i18n-alt="logoAlt" alt="" width="1271" height="1285" loading="lazy">
+      <div>
+        <h2 style="margin-top:0">GEnC YAŞLAN</h2>
+        <p data-i18n="projSub"></p>
+        <p data-i18n="projText"></p>
+        <p class="partners"><span data-i18n="pTR"></span><span data-i18n="pNL"></span><span data-i18n="pLV"></span></p>
+      </div>
+    </div>
+    <div class="okbox" data-i18n="aboutBox"></div>
+    <h2 data-i18n="whatTitle"></h2>
+    <ul>
+      <li data-i18n="what1"></li>
+      <li data-i18n="what2"></li>
+      <li data-i18n="what3"></li>
+    </ul>
+    <h2 data-i18n="privTitle"></h2>
+    <ul>
+      <li data-i18n="priv1"></li>
+      <li data-i18n="priv2"></li>
+    </ul>
+    <h2 data-i18n="impTitle"></h2>
+    <p data-i18n="impText"></p>
+    <div class="btns"><button class="btn ghost" data-act="reset" data-i18n="resetBtn"></button></div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="eu">
+    <img src="img/eu-cofunded.jpg" data-i18n-alt="euAlt" alt="Co-funded by the European Union" width="402" height="127" loading="lazy">
+    <p data-i18n="euText"></p>
+  </div>
+  <span data-i18n="footText"></span>
+  <br><button data-go="sss" data-i18n="footFaq"></button> · <button data-go="hakkinda" data-i18n="footAbout"></button>
+  · <button data-act="lang">🌐 Türkçe · English · Latviešu</button>
+</footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<script src="js/data.js"></script>
+<script src="lang/tr.js"></script>
+<script src="lang/en.js"></script>
+<script src="lang/lv.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
